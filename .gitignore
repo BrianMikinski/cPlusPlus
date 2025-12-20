@@ -43,3 +43,7 @@
 # CMake build directories
 build/
 cmake-build-*/
+
+# CodeQL analysis artifacts
+_codeql_build_dir/
+_codeql_detected_source_root
